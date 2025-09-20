@@ -1,0 +1,9 @@
+# Variables d'environnement
+.env
+.env.*
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
